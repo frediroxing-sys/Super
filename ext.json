@@ -1,0 +1,10 @@
+{
+  "identifier": "com.frediroxing.blocks-editor",
+  "name": "Blocks Editor",
+  "content_type": "SN|Component",
+  "area": "editor-editor",
+  "version": "1.0.0",
+  "description": "Notion/Super-style block editor: slash-menu, headings, lists, checklists, quotes, code blocks, dividers and images, with inline text formatting.",
+  "url": "https://frediroxing-sys.github.io/blocks-editor/",
+  "download_url": "https://github.com/frediroxing-sys/blocks-editor/archive/refs/heads/main.zip"
+}
